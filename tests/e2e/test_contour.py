@@ -75,7 +75,7 @@ def test_contour_with_cutout_is_milled(client: httpx.Client) -> None:
     created = client.post(
         "/api/v1/jobs",
         files=[("boards", ("round.zip", _board_zip(), "application/zip"))],
-        data={"panel": "160x100", "marks": "false"},
+        data={"panel": "160x100", "margin_mm": "3", "marks": "false"},
     )
     assert created.status_code == 201, created.text
     job_id = created.json()["id"]

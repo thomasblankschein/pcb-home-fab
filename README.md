@@ -72,8 +72,8 @@ a Bash shell for the smoke test (on Windows: WSL or Git Bash). Nothing else is i
 built from the repository.
 
 ```bash
-git clone https://github.com/thomasblankschein/PCBHomeFab.git
-cd PCBHomeFab
+git clone https://github.com/thomasblankschein/pcb-home-fab.git
+cd pcb-home-fab
 git checkout vX.Y.Z             # optional: a released version instead of main (list: git tag, notes: CHANGELOG.md)
 cp .env.example .env            # set PCBHOMEFAB_PUBLIC_URL and the two Keycloak passwords (openssl rand -hex 24)
 docker compose up -d --build    # the first build takes a few minutes
