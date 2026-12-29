@@ -40,6 +40,8 @@ jobs:
           echo "KEYCLOAK_ADMIN_PASSWORD=ci-admin-password" >> .env
           echo "KEYCLOAK_DB_PASSWORD=ci-db-password" >> .env
           echo "SITE_ADDRESS=:80" >> .env
+          # port 443 is taken on the ubuntu-26.04 runner; the tests only use HTTP
+          echo "PCBHOMEFAB_HTTPS_PORT=8443" >> .env
           echo "PCBHOMEFAB_RATE_LIMIT_PER_HOUR=300" >> .env
           docker compose up -d --build --wait
       - name: Create an account for the tests

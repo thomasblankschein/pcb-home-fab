@@ -26,8 +26,8 @@ SMB: SQLite needs a local file system.
 ## First start
 
 ```bash
-git clone https://github.com/thomasblankschein/PCBHomeFab.git
-cd PCBHomeFab
+git clone https://github.com/thomasblankschein/pcb-home-fab.git
+cd pcb-home-fab
 cp .env.example .env
 # edit .env: PCBHOMEFAB_PUBLIC_URL, KEYCLOAK_ADMIN_PASSWORD, KEYCLOAK_DB_PASSWORD (openssl rand -hex 24) and SITE_ADDRESS
 docker compose up -d --build                # Keycloak needs about a minute to start
